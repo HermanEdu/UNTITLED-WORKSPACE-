@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: lightgray;
+    padding: 10px;
+}
+
+nav a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.content {
+    padding: 10px;
+    background-color: white;
+}
+
+/* Breakpoint alle 600px */
+@media (max-width: 599px) {
+    body {
+        background-color: lightblue;
+    }
+
+    /* Piilotetaan toinen tekstikappale */
+    .content p:last-of-type {
+        display: none;
+    }
+}
+
+/* Breakpoint 600px - 900px */
+@media (min-width: 600px) and (max-width: 900px) {
+    body {
+        background-color: lightgreen;
+    }
+}
+
+/* Breakpoint yli 900px */
+@media (min-width: 901px) {
+    body {
+        background-color: lightcoral;
+    }
+}
